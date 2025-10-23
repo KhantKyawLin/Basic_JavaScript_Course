@@ -1,0 +1,38 @@
+Compiler Language
+Java (Android application)
+
+Interpreter Language
+Javascript (for Webapplication,Client-side language)
+
+Variable (Case-sensitive)
+var x = 30
+x = 50 /*(override)*/
+let y = 20 /*(blocked scope variable)*/
+
+const z = 10 /*constant cant override */
+
+Char Datatype
+let blood_type: char ="A";
+
+Num Datatype
+let num1: int=200;
+let num2: float=3.14;
+
+Boolean Datatype
+isMale:bool=true;
+
+String Datatype
+let greet:string="Hi, I am Khant Kyaw Lin.";
+
+Javascript Datatypes
+String,number,boolean,null,undefined,NAN(not a number)
+
+
+String DataType
+
+
+
+Number DataType
+
+
+
